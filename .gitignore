@@ -1,0 +1,8 @@
+node_modules/
+dist/
+target/
+.idea/
+*.iml
+.env
+.local-exam.json
+/backend/config/application.properties
